@@ -1,0 +1,4 @@
+Student Management System 
+Student Name : Mokshitha Y
+USN : 4GW25CS058
+Department: CSE
